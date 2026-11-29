@@ -1,0 +1,23 @@
+====================================
+     SYSTEM INFORMATION REPORT
+====================================
+Name: Vanshaj Bhatnagar
+Roll Number: 2601010032
+Date: Sun Nov 29 06:54:36 UTC 2026
+
+----- CPU INFORMATION -----
+CPU Model:                               13th Gen Intel(R) Core(TM) i5-13450HX
+Number of Cores: 8
+
+----- MEMORY INFORMATION -----
+Total Memory: 7.6Gi
+Used Memory: 552Mi
+
+----- TOP 3 CPU PROCESSES -----
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+vanshaj    11443 10.0  0.0   6268  3784 pts/0    S+   06:54   0:00 -bash
+root           1  0.0  0.1  24692 14856 ?        Ss   05:59   0:02 /usr/lib/systemd/systemd --system --deserialize=28
+root        9049  0.0  0.1  33924  9940 ?        Ss   06:05   0:01 /usr/lib/systemd/systemd-udevd
+
+Report generated successfully!
+====================================

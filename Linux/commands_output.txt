@@ -1,0 +1,52 @@
+===== ls -la ~ (Home directory) =====
+total 36
+drwxr-x--- 5 vanshaj vanshaj 4096 Nov 29 06:11 .
+drwxr-xr-x 3 root    root    4096 Nov 29 05:53 ..
+-rw------- 1 vanshaj vanshaj   21 Nov 29 05:56 .bash_history
+-rw-r--r-- 1 vanshaj vanshaj  220 Nov 29 05:53 .bash_logout
+-rw-r--r-- 1 vanshaj vanshaj 3771 Nov 29 05:53 .bashrc
+drwxr-x--- 4 vanshaj vanshaj 4096 Nov 29 05:55 .cache
+drwxr-x--- 3 vanshaj vanshaj 4096 Nov 29 05:55 .config
+drwx------ 3 vanshaj vanshaj 4096 Nov 29 06:11 .local
+-rw-rw-r-- 1 vanshaj vanshaj    0 Nov 29 05:55 .motd_shown
+-rw-r--r-- 1 vanshaj vanshaj  807 Nov 29 05:53 .profile
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  24692 14856 ?        Ss   05:59   0:02 /usr/lib/systemd/systemd --system --deserialize=28
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  05:59   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   05:59   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  05:59   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root         126  0.0  0.0   2888  1948 ?        Ss   05:59   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         134  0.0  0.0   4472  3148 ?        Ss   05:59   0:00 /usr/sbin/cron -f -P
+message+     140  0.0  0.0   9116  5888 ?        Ss   05:59   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         161  0.0  0.3  44096 29824 ?        Ss   05:59   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         165  0.0  0.1  18560  9520 ?        Ss   05:59   0:00 /usr/lib/systemd/systemd-logind
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         301G  135G  166G  45% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.9G   36K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  3.4M  3.8G   1% /init
+none            3.9G  564K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             301G  135G  166G  45% /mnt/c
+D:\             175G   71G  105G  41% /mnt/d
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           780M   12K  780M   1% /run/user/1000
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       545Mi       6.9Gi       4.1Mi       318Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
